@@ -8,7 +8,7 @@ import * as ts from "typescript";
  * （ prerender.mjs や sitemap.mjs にて利用 ）
  * ----------------------------------------------- */
 
-const ROUTE_CONFIG_PATH = "src/router/routeConfig.tsx";
+const ROUTE_CONFIG_PATH = "src/router/_routeConfig.tsx";
 
 const findRouteConfigNode = (sourceFile) => {
   for (const statement of sourceFile.statements) {

@@ -38,4 +38,4 @@
 - OGP 画像は全画面で `VITE_APP_DEFAULT_OG_IMAGE` の設定値が使用されます。
 - canonical URL はアクセス中のオリジンとパスから自動生成され、末尾の `/` は除去されます。
 - `/` と `/example` は `/example/form_example` へリダイレクトされます。`/auth` は認証状態に応じて `/auth/signin` または `/auth/signout` へリダイレクトされます。
-- 一覧は `src/router/routeConfig.tsx` と `src/components/layouts/pageMeta.tsx` の実装内容に基づきます。
+- 一覧は `src/router/_routeConfig.tsx` と `src/components/layouts/pageMeta.tsx` の実装内容に基づきます。
