@@ -27,7 +27,7 @@ const GuestGuard: React.FC<GuardProps> = ({ children }) => {
 };
 
 /*
- * ルート要素生成 処理
+ * ルーティング要素生成 処理
  */
 export const routeElement = ({
   access,

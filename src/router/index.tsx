@@ -1,8 +1,8 @@
 import { Suspense } from "react";
 import { Navigate, Route, Routes } from "react-router-dom";
 
-import { routeElement } from "./guards";
-import routeConfig from "./routeConfig";
+import { routeElement } from "./_guards";
+import routeConfig from "./_routeConfig";
 import PageLoading from "../components/loading/pageLoading";
 import { useAuth } from "../utils/authHelper";
 import { usePVTracking } from "../utils/gaHelper";
@@ -20,8 +20,8 @@ export function Router() {
     <Suspense fallback={<PageLoading />}>
       <Routes>
         {/* ----------------------------------------
-         * 各ルート設定
-         * （ルート追加は routeConfig.tsx を編集）
+         * 各ルーティング設定
+         * （ルーティング追加時は ./_routeConfig.tsx を編集）
          * ----------------------------------------- */}
         {routeConfig.map((route) => (
           <Route
@@ -40,17 +40,17 @@ export function Router() {
           path="/*"
         />
         <Route
-          // ルート遷移時は FormExampleページ へリダイレクト
+          // ルート「/」遷移時は FormExampleページ へリダイレクト
           element={<Navigate replace to="/example/form_example" />}
           path="/"
         />
         <Route
-          // ルート/example 遷移時は FormExampleページ へリダイレクト
+          // ルート「/example」遷移時は FormExampleページ へリダイレクト
           element={<Navigate replace to="/example/form_example" />}
           path="/example"
         />
         <Route
-          // ルート/auth 遷移時はサインイン状態に応じ SignOut/SignInページ へリダイレクト
+          // ルート「/auth」遷移時はサインイン状態に応じ SignOut/SignInページ へリダイレクト
           element={
             isChecking ? (
               <p>認証状態を確認しています...</p>
