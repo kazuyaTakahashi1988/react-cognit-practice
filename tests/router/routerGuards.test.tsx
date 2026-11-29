@@ -3,7 +3,7 @@ import { lazy, Suspense } from "react";
 import { MemoryRouter, Route, Routes, useLocation } from "react-router-dom";
 import { describe, expect, it } from "vitest";
 
-import { routeElement } from "../../src/router/guards";
+import { routeElement } from "../../src/router/_guards";
 import { AuthContext } from "../../src/utils/authHelper/authProvider";
 
 import type { AppRoute, AuthContextValue } from "../../src/lib/types";
